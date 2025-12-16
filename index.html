@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ujunwa Anyaoha — Frontend & MERN Developer</title>
+
+    <meta property="og:title" content="Ujunwa Anyaoha — Frontend & MERN Developer" />
+    <meta property="og:description"
+        content="Building scalable, high-performance web applications for startups and growing teams." />
+    <meta property="og:image" content="https://yourdomain.com/og-image.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourdomain.com" />
+
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Ujunwa Anyaoha is a Frontend & MERN Stack Developer building scalable web applications for startups and growing teams." />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#6366f1",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="bg-[#060B14] text-white antialiased overflow-x-hidden">
+
+    <div class="absolute inset-0 -z-10 overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-[600px] h-[600px] bg-purple-600/30 rounded-full blur-3xl animate-pulse">
+        </div>
+        <div
+            class="absolute top-40 -right-40 w-[600px] h-[600px] bg-cyan-500/30 rounded-full blur-3xl animate-pulse delay-1000">
+        </div>
+    </div>
+
+
+    <!-- NAV -->
+    <header class="fixed top-0 left-0 w-full z-50 backdrop-blur bg-black/50 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-semibold">Ujunwa Anyaoha</span>
+            <a href="https://calendly.com/ujunwaanyaoha4" target="_blank"
+                class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 transition">
+                Book a Call
+            </a>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="relative max-w-7xl mx-auto px-6 pt-36 pb-28">
+        <!-- SOFT GRADIENT ACCENTS -->
+        <div class="absolute inset-0 -z-10 overflow-hidden">
+            <div class="absolute top-20 -left-40 w-[600px] h-[600px] bg-indigo-600/20 blur-3xl"></div>
+            <div class="absolute bottom-0 -right-40 w-[600px] h-[600px] bg-cyan-500/20 blur-3xl"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+
+            <!-- LEFT CONTENT -->
+            <div>
+                <!-- BADGE -->
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 mb-6 text-sm text-cyan-300">
+                    ✨ Available for New Projects
+                </span>
+
+                <!-- HEADLINE -->
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                    Build High-Impact <br />
+                    <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">
+                        Web Applications
+                    </span>
+                </h1>
+
+                <!-- DESCRIPTION -->
+                <p class="mt-6 text-lg text-gray-400 max-w-xl">
+                    I’m <strong class="text-white">Ujunwa Anyaoha</strong>, a Frontend & MERN Stack Developer
+                    helping startups and growing teams build scalable,
+                    performance-driven web products.
+                </p>
+
+                <!-- CTA -->
+                <div class="mt-10 flex flex-wrap gap-4">
+                    <a href="https://calendly.com/ujunwaanyaoha4" target="_blank"
+                        class="px-7 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 transition font-medium">
+                        Book a Call →
+                    </a>
+
+                    <a href="#projects"
+                        class="px-7 py-3 rounded-xl border border-white/15 hover:border-white/30 transition">
+                        View Work
+                    </a>
+                </div>
+            </div>
+
+            <!-- RIGHT VISUAL -->
+            <div class="relative">
+  <!-- BACKGROUND GLOW -->
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(99,102,241,0.25),transparent_60%)] blur-3xl"></div>
+
+  <!-- MAIN CARD -->
+  <div class="relative bg-gradient-to-br from-white/10 to-white/5 
+              backdrop-blur-xl border border-white/10 
+              rounded-3xl p-10 overflow-hidden">
+
+    <!-- GRID PATTERN -->
+    <div class="absolute inset-0 opacity-10 
+      bg-[linear-gradient(to_right,white_1px,transparent_1px),
+          linear-gradient(to_bottom,white_1px,transparent_1px)]
+      bg-[size:40px_40px]">
+    </div>
+
+    <!-- CONTENT -->
+    <div class="relative z-10 text-left">
+      <p class="text-sm text-indigo-400 mb-3 tracking-wide">
+        CREATIVE WEB LAB
+      </p>
+
+      <h3 class="text-3xl font-semibold leading-tight mb-4">
+        Turning ideas into
+        <span class="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">
+          scalable digital products
+        </span>
+      </h3>
+
+      <p class="text-gray-400 text-sm max-w-md">
+        We design and engineer high-performance web experiences
+        that grow with your business.
+      </p>
+    </div>
+
+    <!-- ABSTRACT SHAPES -->
+    <div class="absolute -top-10 -right-10 w-40 h-40 
+                bg-gradient-to-br from-indigo-500 to-cyan-500 
+                rounded-full blur-3xl opacity-40"></div>
+
+    <div class="absolute bottom-0 left-10 w-24 h-24 
+                bg-gradient-to-br from-fuchsia-500 to-indigo-500 
+                rounded-full blur-2xl opacity-40"></div>
+  </div>
+
+  <!-- FLOATING METRICS -->
+  <!-- see next -->
+</div>
+
+<!-- Metric 1 -->
+<!-- <div class="absolute -top-6 left-6 bg-black/60 backdrop-blur-lg 
+            border border-white/10 rounded-xl px-5 py-4">
+  <p class="text-sm text-gray-400">Projects Delivered</p>
+  <p class="text-xl font-semibold text-indigo-400">30+</p>
+</div> -->
+
+<!-- Metric 2 -->
+<div class="absolute top-1/2 -right-8 bg-black/60 backdrop-blur-lg 
+            border border-white/10 rounded-xl px-5 py-4">
+  <p class="text-sm text-gray-400">Avg Performance</p>
+  <p class="text-xl font-semibold text-cyan-400">98%</p>
+</div>
+
+<!-- Metric 3 -->
+<!-- <div class="absolute -bottom-18 left-10 bg-black/60 backdrop-blur-lg 
+            border border-white/10 rounded-xl px-5 py-4">
+  <p class="text-sm text-gray-400">Client Retention</p>
+  <p class="text-xl font-semibold text-emerald-400">100%</p>
+</div> -->
+
+        </div>
+
+
+        
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+        <!-- Section header -->
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-16">
+            <div class="max-w-2xl">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    What I Help You Build
+                </h2>
+                <p class="text-gray-400">
+                    End-to-end web solutions designed for performance,
+                    scalability, and long-term growth.
+                </p>
+            </div>
+
+            <a href="#contact"
+                class="hidden md:inline-flex items-center gap-2 text-indigo-400 hover:text-indigo-300 transition">
+                View All Services →
+            </a>
+        </div>
+
+        <!-- Services grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Card 1 -->
+            <div class="relative group">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition">
+                </div>
+                <div
+                    class="relative bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition">
+
+                    <!-- Icon -->
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.8"
+                            viewBox="0 0 24 24">
+                            <path d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </div>
+
+                    <h3 class="text-lg font-semibold mb-3">Frontend Engineering</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Building fast, accessible, and responsive user interfaces
+                        using modern frontend technologies.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="relative group">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition">
+                </div>
+                <div
+                    class="relative bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition">
+
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.8"
+                            viewBox="0 0 24 24">
+                            <path d="M3 7h18M3 12h18M3 17h18" />
+                        </svg>
+                    </div>
+
+                    <h3 class="text-lg font-semibold mb-3">Full-Stack Applications</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Scalable MERN applications with secure APIs,
+                        authentication, and database architecture.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="relative group">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition">
+                </div>
+                <div
+                    class="relative bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition">
+
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.8"
+                            viewBox="0 0 24 24">
+                            <path d="M12 6v12M6 12h12" />
+                        </svg>
+                    </div>
+
+                    <h3 class="text-lg font-semibold mb-3">Product UI Implementation</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Translating Figma designs into pixel-perfect,
+                        production-ready interfaces.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="relative group">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition">
+                </div>
+                <div
+                    class="relative bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition">
+
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.8"
+                            viewBox="0 0 24 24">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+
+                    <h3 class="text-lg font-semibold mb-3">Integrations & Automation</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Connecting applications to APIs and third-party services
+                        to automate workflows.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="relative group">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition">
+                </div>
+                <div
+                    class="relative bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition">
+
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.8"
+                            viewBox="0 0 24 24">
+                            <path d="M12 4v16m8-8H4" />
+                        </svg>
+                    </div>
+
+                    <h3 class="text-lg font-semibold mb-3">Performance Optimization</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Improving load times, SEO, and user experience
+                        for production applications.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="relative group">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition">
+                </div>
+                <div
+                    class="relative bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition">
+
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="1.8"
+                            viewBox="0 0 24 24">
+                            <path d="M17 20h5V4H2v16h5" />
+                        </svg>
+                    </div>
+
+                    <h3 class="text-lg font-semibold mb-3">Tech Training & Mentorship</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Practical training and mentorship for individuals
+                        and teams building real-world projects.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="max-w-7xl mx-auto px-6 py-24">
+        <div class="max-w-2xl mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Selected Work
+            </h2>
+            <p class="text-gray-400">
+                Real-world applications built with modern technologies,
+                focusing on performance, scalability, and user experience.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+            <!-- PROJECT -->
+            <div class="group relative">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-3xl transition">
+                </div>
+                <div class="relative bg-white/5 border border-white/10 rounded-3xl overflow-hidden">
+                    <img src="cele.png" alt="Celestial Crafters Website" class="w-full h-56 object-cover" />
+                    <div class="p-6">
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/10">
+                            Full-Stack
+                        </span>
+                        <h3 class="text-xl font-semibold mt-3 mb-2">
+                            Celestial Crafters
+                        </h3>
+                        <p class="text-gray-400 text-sm">
+                            Company website with structured content, modern UI,
+                            and scalable backend architecture.
+                        </p>
+
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 text-xs rounded-full bg-white/10">React</span>
+                            <span class="px-3 py-1 text-xs rounded-full bg-white/10">Node.js</span>
+                            <span class="px-3 py-1 text-xs rounded-full bg-white/10">MongoDB</span>
+                        </div>
+
+                        <!-- CTA -->
+                        <a href="https://celestialcrafters.co.ke/celestialcraftersweb/" target="_blank"
+                            class="text-indigo-400 text-sm hover:text-indigo-300 transition">
+                            View Project →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-3xl transition">
+                </div>
+                <div class="relative bg-white/5 border border-white/10 rounded-3xl overflow-hidden">
+                    <img src="movie.png" alt="Kanban Dashboard" class="w-full h-56 object-cover" />
+                    <div class="p-6">
+                        <span class="text-xs px-3 py-1 rounded-full bg-white/10">
+                            Full-Stack
+                        </span>
+                        <h3 class="text-xl font-semibold mt-3 mb-2">
+                            Movie Recommendation App
+                        </h3>
+                        <p class="text-gray-400 text-sm">
+                            Full-stack movie discovery platform with user
+                            authentication, favorites, and recommendations.
+                        </p>
+
+                        <!-- Tech Stack -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 text-xs rounded-full bg-white/10">React</span>
+                            <span class="px-3 py-1 text-xs rounded-full bg-white/10">Node.js</span>
+                            <span class="px-3 py-1 text-xs rounded-full bg-white/10">MongoDB</span>
+                        </div>
+
+                        <!-- CTA -->
+                        <a href="https://movie-app-zeta-dusky.vercel.app/" target="_blank" class="text-indigo-400 text-sm hover:text-indigo-300 transition">
+                            View Project →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- why chose me -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+  <!-- Header -->
+  <div class="max-w-2xl mb-16">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">
+      Why Clients Choose Me
+    </h2>
+    <p class="text-gray-400">
+      A balance of strong engineering, clean design,
+      and reliable delivery — focused on real business impact.
+    </p>
+  </div>
+
+  <!-- Grid -->
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Card -->
+    <div class="relative group">
+      <div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition"></div>
+      <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6">
+        <div class="mb-4 w-12 h-12 flex items-center justify-center rounded-xl bg-white/10">
+          <!-- Light Bulb Icon -->
+          <svg class="w-6 h-6 text-cyan-400" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 18h.01M9 21h6m-3-3a7 7 0 10-7-7c0 2.5 1.5 4.5 3 6h8c1.5-1.5 3-3.5 3-6a7 7 0 10-7 7z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Product-Driven Mindset</h3>
+        <p class="text-gray-400 text-sm">
+          I build solutions that prioritize usability,
+          performance, and long-term growth.
+        </p>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="relative group">
+      <div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition"></div>
+      <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6">
+        <div class="mb-4 w-12 h-12 flex items-center justify-center rounded-xl bg-white/10">
+          <!-- Code Icon -->
+          <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Modern Tech Stack</h3>
+        <p class="text-gray-400 text-sm">
+          React, Node.js, MongoDB, and Next.js —
+          scalable tools trusted by startups.
+        </p>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="relative group">
+      <div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition"></div>
+      <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6">
+        <div class="mb-4 w-12 h-12 flex items-center justify-center rounded-xl bg-white/10">
+          <!-- Layers Icon -->
+          <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 2l9 5-9 5-9-5 9-5zM3 12l9 5 9-5M3 17l9 5 9-5" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Scalable Architecture</h3>
+        <p class="text-gray-400 text-sm">
+          Clean, maintainable codebases that support
+          future features and scaling.
+        </p>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="relative group">
+      <div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition"></div>
+      <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6">
+        <div class="mb-4 w-12 h-12 flex items-center justify-center rounded-xl bg-white/10">
+          <!-- Chat Icon -->
+          <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4-4 7-9 7a9.7 9.7 0 01-4-.8L3 19l1.2-3.2A7 7 0 013 12c0-4 4-7 9-7s9 3 9 7z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Clear Communication</h3>
+        <p class="text-gray-400 text-sm">
+          Transparent timelines, frequent updates,
+          and smooth collaboration.
+        </p>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="relative group">
+      <div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition"></div>
+      <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6">
+        <div class="mb-4 w-12 h-12 flex items-center justify-center rounded-xl bg-white/10">
+          <!-- Globe Icon -->
+          <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 0c3 3 3 9 0 12-3-3-3-9 0-12zm0 0c-3 3-3 9 0 12" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Global Experience</h3>
+        <p class="text-gray-400 text-sm">
+          Experience working with international teams
+          and remote-first environments.
+        </p>
+      </div>
+    </div>
+
+    <!-- Card -->
+    <div class="relative group">
+      <div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-cyan-500/20 opacity-0 group-hover:opacity-100 blur-2xl transition"></div>
+      <div class="relative bg-white/5 border border-white/10 rounded-2xl p-6">
+        <div class="mb-4 w-12 h-12 flex items-center justify-center rounded-xl bg-white/10">
+          <!-- Shield Check Icon -->
+          <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4zm-2 10l2 2 4-4" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold mb-2">Reliable Delivery</h3>
+        <p class="text-gray-400 text-sm">
+          On-time delivery with attention to detail,
+          testing, and post-launch support.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="px-6 py-32 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">
+            Let’s build something bold.
+        </h2>
+        <p class="text-gray-400 mb-10 max-w-xl mx-auto">
+            Looking to build or improve a web product?
+            I’m available for freelance work and collaborations.
+        </p>
+
+        <div className="flex justify-center flex-wrap">
+            <a href="https://calendly.com/ujunwaanyaoha4" target="_blank"
+                class="px-6 py-3 me-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 transition">
+                Book a Call
+            </a>
+
+            <a href="https://wa.me/2348146814990?text=Hi%20Ujunwa,%20I%20would%20like%20to%20work%20with%20you"
+                target="_blank" class="px-6 py-3 rounded-xl border border-white/20 hover:border-white/40">
+                Chat on WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 py-6 text-center text-gray-500 text-sm">
+        © 2025 Ujunwa Anyaoha. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
